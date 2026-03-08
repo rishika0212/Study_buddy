@@ -197,6 +197,7 @@ def get_preset_config(preset: DeploymentPreset) -> Dict:
             "DISABLE_CACHING": False,
             "QUESTION_POOL_SIZE": 20,
             "METRICS_RETENTION_DAYS": 7,
+
             "MAX_CONCURRENT_GENERATION_TASKS": 10,
         },
         DeploymentPreset.LOW_RESOURCE: {
